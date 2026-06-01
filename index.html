@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Palak Singh — Flutter Developer & UI/UX Designer</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">PS</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="palak_resume.pdf" target="_blank" class="btn btn-sm">Resume</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <a href="palak_resume.pdf" target="_blank" class="btn btn-sm">Resume</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-content">
+      <p class="hero-greeting reveal">Hi, I'm</p>
+      <h1 class="hero-name reveal">Palak Singh</h1>
+      <div class="hero-roles reveal">
+        <span class="role-tag">Flutter Developer</span>
+        <span class="role-dot">·</span>
+        <span class="role-tag">UI/UX Designer</span>
+        <span class="role-dot">·</span>
+        <span class="role-tag">Mobile Product Builder</span>
+      </div>
+      <p class="hero-subtitle reveal">
+        B.Tech CS undergrad building cross-platform mobile apps<br class="desktop-only" />
+        and designing interfaces that people actually enjoy using.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-links reveal">
+        <a href="https://linkedin.com/in/palak-singh-79a4ba320" target="_blank" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://github.com/PalakSingh127" target="_blank" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <a href="mailto:palak12237@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">About Me</h2>
+      <div class="about-grid">
+        <div class="about-avatar reveal">
+          <div class="avatar-ring">
+            <div class="avatar-inner">PS</div>
+          </div>
+          <div class="avatar-status">
+            <span class="status-dot"></span> Open to Opportunities
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p>
+            I'm a <strong>B.Tech Computer Science</strong> undergraduate at Shri Ramswaroop Memorial University, Lucknow (2027), who completed two internships before my sophomore year — one building cross-platform Flutter apps for production and another owning end-to-end UI/UX design for a live company website.
+          </p>
+          <p>
+            I'm proficient across the <strong>full mobile product lifecycle</strong> — from user research and Figma prototyping through Flutter implementation and Firebase backend integration. I care deeply about design thinking and engineering precision working in tandem to deliver outcomes users actually value.
+          </p>
+          <div class="about-meta">
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Lucknow, UP
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              2 Internships
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              Flutter + Figma
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title reveal">Technical Skills</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+          </div>
+          <h3>Mobile Dev</h3>
+          <div class="skill-tags">
+            <span class="tag tag-primary">Flutter</span>
+            <span class="tag tag-primary">Dart</span>
+            <span class="tag">Android</span>
+            <span class="tag">iOS</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <h3>Backend</h3>
+          <div class="skill-tags">
+            <span class="tag tag-primary">Firebase</span>
+            <span class="tag tag-primary">Firestore</span>
+            <span class="tag">Auth</span>
+            <span class="tag">Storage</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+          </div>
+          <h3>Design</h3>
+          <div class="skill-tags">
+            <span class="tag tag-primary">Figma</span>
+            <span class="tag">Wireframing</span>
+            <span class="tag">Prototyping</span>
+            <span class="tag">User Research</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Languages & Tools</h3>
+          <div class="skill-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Java</span>
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">Android Studio</span>
+            <span class="tag">VS Code</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Experience</h2>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Flutter Mobile App Developer Intern</h3>
+                <p class="timeline-company">Alpha Consultancy Services <span class="timeline-location">· Banapura, Madhya Pradesh</span></p>
+              </div>
+              <span class="timeline-date">Dec 2025 – Feb 2026</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Engineered <strong>cross-platform Flutter apps</strong> (Android + iOS) from feature scope to production release, maintaining UI consistency with zero platform-specific regressions.</li>
+              <li>Architected <strong>Firebase integration layer</strong> (Auth, Firestore, Storage) for core modules — reducing backend setup time by an estimated <em class="highlight">40%</em> per feature cycle.</li>
+              <li>Diagnosed and resolved <strong>15+ pre-release defects</strong> across two production release cycles through widget-level debugging and regression testing.</li>
+              <li>Built responsive <strong>Material Design UI</strong> components across multiple screens, reducing QA-flagged inconsistencies by approximately <em class="highlight">60%</em>.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag tag-sm">Flutter</span>
+              <span class="tag tag-sm">Dart</span>
+              <span class="tag tag-sm">Firebase</span>
+              <span class="tag tag-sm">Material Design</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">UI/UX Design Intern</h3>
+                <p class="timeline-company">Aara Technologies <span class="timeline-location">· Lucknow, Uttar Pradesh</span></p>
+              </div>
+              <span class="timeline-date">Aug 2025 – Sep 2025</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Owned end-to-end design of <strong>Aara Technologies' official company website</strong> — information architecture, visual design system, and responsive layout — shipped to production.</li>
+              <li>Delivered <strong>high-fidelity Figma prototypes</strong> for 3+ digital products, iterating from stakeholder brief to approved prototype within <em class="highlight">2-week sprint cycles</em>.</li>
+              <li>Applied UX research methods (user personas, task-flow analysis, heuristic evaluation) to reduce navigation friction across primary user journeys.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag tag-sm">Figma</span>
+              <span class="tag tag-sm">UX Research</span>
+              <span class="tag tag-sm">Prototyping</span>
+              <span class="tag tag-sm">Design Systems</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title reveal">Projects</h2>
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <div class="project-top">
+            <div class="project-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <a href="https://github.com/PalakSingh127" target="_blank" class="project-link" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+          </div>
+          <h3>Face Recognition Attendance System</h3>
+          <p>Mobile platform automating student attendance via face recognition for 30+ student cohorts. Multi-role access (admin/teacher/student), real-time Firestore sync, 8+ custom screens.</p>
+          <div class="project-tags">
+            <span class="tag tag-sm tag-primary">Flutter</span>
+            <span class="tag tag-sm">Firebase Auth</span>
+            <span class="tag tag-sm">Cloud Firestore</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-top">
+            <div class="project-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </div>
+            <a href="https://github.com/PalakSingh127" target="_blank" class="project-link" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+          </div>
+          <h3>Real-Time Task Manager</h3>
+          <p>Full-featured task app with Firebase Auth, real-time CRUD via Firestore, and state-managed UI across 5+ screens. Light/dark mode with zero data loss on restart.</p>
+          <div class="project-tags">
+            <span class="tag tag-sm tag-primary">Flutter</span>
+            <span class="tag tag-sm">Dart</span>
+            <span class="tag tag-sm">Firebase Auth</span>
+            <span class="tag tag-sm">Cloud Firestore</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-top">
+            <div class="project-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <span class="project-badge">Figma</span>
+          </div>
+          <h3>WhatsApp UI Redesign</h3>
+          <p>Conceptual redesign of WhatsApp's core interface demonstrating command of information hierarchy, component systems, and interaction patterns at consumer app scale.</p>
+          <div class="project-tags">
+            <span class="tag tag-sm tag-primary">Figma</span>
+            <span class="tag tag-sm">UX Research</span>
+            <span class="tag tag-sm">Design Systems</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-top">
+            <div class="project-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            </div>
+            <span class="project-badge">Figma</span>
+          </div>
+          <h3>Pinterest UI Redesign</h3>
+          <p>Interaction redesign exploring improved content discovery and grid-layout patterns, focused on reducing cognitive load while preserving brand aesthetic.</p>
+          <div class="project-tags">
+            <span class="tag tag-sm tag-primary">Figma</span>
+            <span class="tag tag-sm">Visual Design</span>
+            <span class="tag tag-sm">Prototyping</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION + CERTIFICATIONS -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="edu-cert-grid">
+
+        <div>
+          <h2 class="section-title reveal">Education</h2>
+          <div class="edu-list">
+            <div class="edu-card reveal">
+              <div class="edu-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <div class="edu-info">
+                <h3>B.Tech — Computer Science</h3>
+                <p class="edu-school">Shri Ramswaroop Memorial University, Lucknow</p>
+                <span class="edu-year">2023 – 2027</span>
+              </div>
+            </div>
+            <div class="edu-card reveal">
+              <div class="edu-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <div class="edu-info">
+                <h3>12th — PCM (CBSE)</h3>
+                <p class="edu-school">Central Academy Sr. Secondary, Barabanki</p>
+                <span class="edu-year">Completed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="section-title reveal">Certifications</h2>
+          <div class="cert-card reveal">
+            <div class="cert-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <div class="cert-info">
+              <h3>Introduction to Cloud</h3>
+              <p>IBM · Cognitive Class.ai</p>
+              <span class="cert-date">Sep 2024</span>
+            </div>
+          </div>
+
+          <div class="languages-card reveal">
+            <h3 class="languages-title">Languages</h3>
+            <div class="lang-item">
+              <span class="lang-name">English</span>
+              <span class="lang-level">Professional</span>
+            </div>
+            <div class="lang-item">
+              <span class="lang-name">Hindi</span>
+              <span class="lang-level">Native</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title reveal">Get In Touch</h2>
+      <p class="contact-subtitle reveal">I'm actively looking for mobile development and design internship or full-time roles. Feel free to reach out!</p>
+      <div class="contact-grid">
+        <a href="mailto:palak12237@gmail.com" class="contact-card reveal">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div class="contact-info">
+            <h3>Email</h3>
+            <p>palak12237@gmail.com</p>
+          </div>
+          <svg class="contact-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/palak-singh-79a4ba320" target="_blank" class="contact-card reveal">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </div>
+          <div class="contact-info">
+            <h3>LinkedIn</h3>
+            <p>palak-singh-79a4ba320</p>
+          </div>
+          <svg class="contact-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="https://github.com/PalakSingh127" target="_blank" class="contact-card reveal">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </div>
+          <div class="contact-info">
+            <h3>GitHub</h3>
+            <p>PalakSingh127</p>
+          </div>
+          <svg class="contact-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="tel:+916394538280" class="contact-card reveal">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.28h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.88a16 16 0 0 0 8 8l.71-.71a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 23 18.2v-.08a2 2 0 0 1-.08.8z"/></svg>
+          </div>
+          <div class="contact-info">
+            <h3>Phone</h3>
+            <p>+91-6394538280</p>
+          </div>
+          <svg class="contact-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">
+        Designed & Built by <strong>Palak Singh</strong>
+        <span class="footer-dot">·</span>
+        <a href="mailto:palak12237@gmail.com">palak12237@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
